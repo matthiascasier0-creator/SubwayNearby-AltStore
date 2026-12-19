@@ -15,6 +15,15 @@
       "tintColor": "#106344",
       "versions": [
         {
+          "version": "1.5",
+          "buildVersion": "6",
+          "date": "2026-12-19T03:56:17+00:00",
+          "localizedDescription": "A glowing pointer and turn arc guide you toward the nearest Subway. The dial turns green when you face the shop.",
+          "downloadURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/SubwayNearby-1.5-6.ipa",
+          "size": 236691,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "5",
           "date": "2026-12-19T03:50:54+00:00",
