@@ -1,0 +1,37 @@
+{
+  "name": "Subway Nearby",
+  "identifier": "com.example.subwaynearby.source",
+  "sourceURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/icon.png",
+  "tintColor": "#106344",
+  "apps": [
+    {
+      "name": "Subway Nearby",
+      "bundleIdentifier": "com.example.subwaynearby",
+      "developerName": "matthiascasier0-creator",
+      "iconURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/icon.png",
+      "subtitle": "A compass for Subway shops",
+      "localizedDescription": "Find the nearest Subway sandwich shop, set your alert distance and tap a nearby alert for live tracking. Independent app for iPhone.",
+      "tintColor": "#106344",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "4",
+          "date": "2026-12-19T03:45:19+00:00",
+          "localizedDescription": "The compass points to the nearest shop. Set a distance between 0.1 and 20 miles to get an alert when you enter range.",
+          "downloadURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/SubwayNearby-1.3-4.ipa",
+          "size": 225858,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "When you enable automatic alerts, your iPhone checks whether you approach a Subway and can send a nearby shop alert. Tap the alert to start live tracking.",
+          "NSLocationWhenInUseUsageDescription": "Find the closest Subway and show its distance and compass direction."
+        },
+        "entitlements": []
+      }
+    }
+  ],
+  "news": []
+}
