@@ -15,6 +15,15 @@
       "tintColor": "#106344",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "7",
+          "date": "2026-12-19T05:41:10+00:00",
+          "localizedDescription": "Open Map to see nearby Subway shops. Tap a pin for the address, distance and walking directions.",
+          "downloadURL": "https://raw.githubusercontent.com/matthiascasier0-creator/SubwayNearby-AltStore/main/SubwayNearby-1.6-7.ipa",
+          "size": 259179,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.5",
           "buildVersion": "6",
           "date": "2026-12-19T03:56:17+00:00",
